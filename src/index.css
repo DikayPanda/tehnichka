@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #eef0ea;
+  background: #0c100d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --bg: #0c100d;
+  --sidebar: #101510;
+  --panel: #151a15;
+  --panel-raised: #1a201a;
+  --panel-soft: #1c231c;
+  --line: rgba(215, 229, 211, .095);
+  --line-strong: rgba(215, 229, 211, .16);
+  --text: #eef0ea;
+  --muted: #929b91;
+  --faint: #697269;
+  --lime: #d3ef86;
+  --lime-dim: #a9c46b;
+  --mint: #91c8ac;
+  --orange: #e3aa78;
+  --red: #e89183;
+  --display: 'Manrope', 'Segoe UI', sans-serif;
+  --mono: 'DM Mono', 'Consolas', monospace;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; background: var(--bg); }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--bg); }
+button, input, textarea, select { font: inherit; }
+button { color: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+::selection { color: #0d120d; background: var(--lime); }
+a { color: inherit; }
